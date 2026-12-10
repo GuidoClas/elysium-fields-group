@@ -75,7 +75,7 @@ h1 em, h2 em { font-style: italic; color: var(--forest); }
 h2 { font-size: clamp(32px, 4vw, 46px); line-height: 1.08; }
 h3 { font-size: 24px; line-height: 1.2; }
 .lead { font-size: 19px; color: var(--ink-2); max-width: 60ch; }
-section { padding: 104px 0; }
+section { padding: 104px 0; scroll-margin-top: 72px; }
 @media (max-width: 700px) { section { padding: 72px 0; } }
 .section-head { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: end; margin-bottom: 56px; }
 .section-head p { margin: 0; color: var(--ink-2); }
